@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -215,6 +216,17 @@ h2 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(42px, 5vw, 64px); l
 .submit-btn { background: var(--accent); color: var(--black); font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 14px; padding: 18px 40px; border: none; cursor: pointer; letter-spacing: 1px; text-transform: uppercase; transition: background 0.2s; align-self: flex-start; }
 .submit-btn:hover { background: var(--accent2); }
 .form-note { font-size: 12px; color: var(--muted); margin-top: -8px; }
+.quick-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 8px; }
+.quick-btn { display: flex; align-items: center; gap: 14px; padding: 20px 24px; text-decoration: none; transition: transform 0.15s, opacity 0.2s; }
+.quick-btn:hover { transform: translateY(-2px); opacity: 0.9; }
+.quick-btn-call { background: var(--accent); color: var(--black); }
+.quick-btn-email { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+.quick-btn-icon { font-size: 24px; }
+.quick-btn-label { font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; }
+.quick-btn-sub { font-size: 12px; opacity: 0.75; margin-top: 2px; }
+.form-divider { text-align: center; position: relative; margin: 8px 0; }
+.form-divider::before { content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: var(--border); }
+.form-divider span { position: relative; background: var(--black); padding: 0 16px; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
 
 /* FOOTER */
 footer { background: #060608; padding: 60px 5% 30px; border-top: 1px solid var(--border); }
@@ -550,7 +562,28 @@ footer { background: #060608; padding: 60px 5% 30px; border-top: 1px solid var(-
       </div>
     </div>
 
-    <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-label="Contact form">
+    <form class="contact-form" action="https://formspree.io/f/mbdwpbwy" method="POST" aria-label="Contact form">
+
+      <!-- QUICK CONTACT BUTTONS -->
+      <div class="quick-contact">
+        <a href="tel:07881874353" class="quick-btn quick-btn-call">
+          <span class="quick-btn-icon">📞</span>
+          <div>
+            <div class="quick-btn-label">Call Us Now</div>
+            <div class="quick-btn-sub">07881 874353</div>
+          </div>
+        </a>
+        <a href="mailto:info@stromss.com" class="quick-btn quick-btn-email">
+          <span class="quick-btn-icon">✉</span>
+          <div>
+            <div class="quick-btn-label">Email Us</div>
+            <div class="quick-btn-sub">info@stromss.com</div>
+          </div>
+        </a>
+      </div>
+
+      <div class="form-divider"><span>or fill in the form below</span></div>
+
       <div class="form-row">
         <div class="form-group"><label for="fname">First Name</label><input type="text" id="fname" name="first_name" placeholder="John" required></div>
         <div class="form-group"><label for="lname">Last Name</label><input type="text" id="lname" name="last_name" placeholder="Smith" required></div>
@@ -561,12 +594,12 @@ footer { background: #060608; padding: 60px 5% 30px; border-top: 1px solid var(-
         <label for="service">Service Required</label>
         <select id="service" name="service" required>
           <option value="">Select a service...</option>
-          <option value="cctv">CCTV Installation</option>
-          <option value="access">Access Control</option>
-          <option value="intruder">Intruder Alarm</option>
-          <option value="panic">Panic Alarm</option>
-          <option value="it">IT Support</option>
-          <option value="multiple">Multiple Services</option>
+          <option value="CCTV Installation">CCTV Installation</option>
+          <option value="Access Control">Access Control</option>
+          <option value="Intruder Alarm">Intruder Alarm</option>
+          <option value="Panic Alarm">Panic Alarm</option>
+          <option value="IT Support">IT Support</option>
+          <option value="Multiple Services">Multiple Services</option>
         </select>
       </div>
       <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell us about your property and what you need..."></textarea></div>
